@@ -1,0 +1,14 @@
+{
+  "name": "depogram-api-examples",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "ping": "node ping.js",
+    "send-products": "node send-products.js",
+    "fetch-events": "node fetch-events.js",
+    "webhook": "node webhook.js"
+  }
+}
